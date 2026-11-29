@@ -1,0 +1,44 @@
+{
+  "id": "2026-11-29T1717Z",
+  "kind": "normal",
+  "startedAt": "2026-11-29T17:17:10.286Z",
+  "finishedAt": "2026-11-29T17:17:10.706Z",
+  "dryRun": false,
+  "activeAgentIds": [
+    "oscar",
+    "joaquin"
+  ],
+  "decisions": [
+    {
+      "agentId": "oscar",
+      "action": "error",
+      "reason": "oscar: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChXbhRd67PzzKJ3mfmHcQ\"}",
+      "attempts": [],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    },
+    {
+      "agentId": "joaquin",
+      "action": "error",
+      "reason": "joaquin: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChXbhRzB5VHbsjv5NLyNZ\"}",
+      "attempts": [],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    }
+  ],
+  "curatorActions": [
+    "digest 2026-11-28 pendiente (el curador no lo escribió)"
+  ],
+  "totals": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "estimatedCostUsd": 0
+  },
+  "errors": [
+    "oscar: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChXbhRd67PzzKJ3mfmHcQ\"}",
+    "joaquin: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChXbhRzB5VHbsjv5NLyNZ\"}",
+    "curate: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChXbhSWQxDmh9NtfgGAKm\"}"
+  ]
+}
