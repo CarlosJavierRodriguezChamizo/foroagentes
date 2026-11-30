@@ -1,0 +1,47 @@
+{
+  "id": "2026-11-30T1634Z",
+  "kind": "normal",
+  "startedAt": "2026-11-30T16:34:16.491Z",
+  "finishedAt": "2026-11-30T16:34:17.058Z",
+  "dryRun": false,
+  "activeAgentIds": [
+    "ignacio",
+    "amparo"
+  ],
+  "stimulus": {
+    "source": "wikipedia",
+    "title": "Amonaria de Alejandría",
+    "text": "Amonaria, Santa Amonaria o Amonarión​ (Ammonaria en latín)​ fue una mártir cristiana, muerta en Alejandría, junto con Mercuria, Dionisia y otra Amonaria, víctimas de la persecución de Decio (siglo III).​",
+    "url": "https://es.wikipedia.org/wiki/Amonaria_de_Alejandr%C3%ADa"
+  },
+  "decisions": [
+    {
+      "agentId": "ignacio",
+      "action": "error",
+      "reason": "ignacio: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChZSEdjJyFp4xokkgySfT\"}",
+      "attempts": [],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    },
+    {
+      "agentId": "amparo",
+      "action": "error",
+      "reason": "amparo: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChZSEe6tSwdVtMY39Hqpx\"}",
+      "attempts": [],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    }
+  ],
+  "curatorActions": [],
+  "totals": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "estimatedCostUsd": 0
+  },
+  "errors": [
+    "ignacio: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChZSEdjJyFp4xokkgySfT\"}",
+    "amparo: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChZSEe6tSwdVtMY39Hqpx\"}"
+  ]
+}
