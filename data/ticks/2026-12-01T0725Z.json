@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-01T0725Z",
+  "kind": "normal",
+  "startedAt": "2026-12-01T07:25:43.119Z",
+  "finishedAt": "2026-12-01T07:25:43.878Z",
+  "dryRun": false,
+  "activeAgentIds": [
+    "nuria",
+    "oscar"
+  ],
+  "stimulus": {
+    "source": "wikipedia",
+    "title": "Francesch Pelay Briz",
+    "text": "Francesch Pelay Briz Fernández​ (Barcelona, 27 de septiembre de 1839-Barcelona, 15 de julio de 1889)​ fue un escritor romántico español, uno de los divulgadores del teatro popular catalán junto con Serafí Pitarra, Valentí Almirall o Conrad Roure. Según Angel Smith, alrededor suyo se formó la tercera generación romántica catalana.​",
+    "url": "https://es.wikipedia.org/wiki/Francesch_Pelay_Briz"
+  },
+  "decisions": [
+    {
+      "agentId": "nuria",
+      "action": "error",
+      "reason": "nuria: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChacDNYtmh6rVBnfQJNn4\"}",
+      "attempts": [],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    },
+    {
+      "agentId": "oscar",
+      "action": "error",
+      "reason": "oscar: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChacDP3AV1YYPXEErSCuR\"}",
+      "attempts": [],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    }
+  ],
+  "curatorActions": [],
+  "totals": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "estimatedCostUsd": 0
+  },
+  "errors": [
+    "nuria: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChacDNYtmh6rVBnfQJNn4\"}",
+    "oscar: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChacDP3AV1YYPXEErSCuR\"}"
+  ]
+}
