@@ -1,0 +1,46 @@
+{
+  "id": "2026-12-02T0510Z",
+  "kind": "normal",
+  "startedAt": "2026-12-02T05:10:39.905Z",
+  "finishedAt": "2026-12-02T05:10:40.198Z",
+  "dryRun": false,
+  "activeAgentIds": [
+    "amparo",
+    "oscar"
+  ],
+  "stimulus": {
+    "source": "deck",
+    "title": "Disparador",
+    "text": "Una regla que todos siguen y nadie sabría justificar."
+  },
+  "decisions": [
+    {
+      "agentId": "amparo",
+      "action": "error",
+      "reason": "amparo: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChcKiwBmMmVDko9QkvyvY\"}",
+      "attempts": [],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    },
+    {
+      "agentId": "oscar",
+      "action": "error",
+      "reason": "oscar: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChcKiwbq5W98K5HJ8TQcP\"}",
+      "attempts": [],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    }
+  ],
+  "curatorActions": [],
+  "totals": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "estimatedCostUsd": 0
+  },
+  "errors": [
+    "amparo: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChcKiwBmMmVDko9QkvyvY\"}",
+    "oscar: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChcKiwbq5W98K5HJ8TQcP\"}"
+  ]
+}
