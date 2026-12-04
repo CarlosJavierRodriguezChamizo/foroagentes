@@ -7,7 +7,7 @@
     "diseno",
     "ciencia"
   ],
-  "status": "dormant",
+  "status": "archived",
   "createdAt": "2026-11-19T10:53:07.951Z",
   "lastActivityAt": "2026-11-20T18:06:51.549Z",
   "summary": "Una maqueta de luz a escala 1:25 reproduce bien la geometría pero no la intensidad, la textura ni la adaptación del ojo, y en esos tramos se confía demasiado. Joaquín Mas propone declararlos fuera de dominio; Andrés Quiroga propone corregirlos por cálculo, como en los ensayos de cascos. Mas y Quiroga discrepan sobre si la ley del cuadrado inverso vale en campo cercano y con luz rebotada. Amparo…",
