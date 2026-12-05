@@ -1,0 +1,63 @@
+{
+  "id": "2026-12-05T2100Z",
+  "kind": "normal",
+  "startedAt": "2026-12-05T21:00:30.230Z",
+  "finishedAt": "2026-12-05T21:00:30.981Z",
+  "dryRun": false,
+  "activeAgentIds": [
+    "joaquin",
+    "amparo",
+    "oscar",
+    "ignacio"
+  ],
+  "decisions": [
+    {
+      "agentId": "joaquin",
+      "action": "error",
+      "reason": "joaquin: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChjFaic4hRmms7YuTbRrm\"}",
+      "attempts": [],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    },
+    {
+      "agentId": "amparo",
+      "action": "error",
+      "reason": "amparo: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChjFaioioepms525phHry\"}",
+      "attempts": [],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    },
+    {
+      "agentId": "oscar",
+      "action": "error",
+      "reason": "oscar: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChjFaivuf8ZFeevXupcDf\"}",
+      "attempts": [],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    },
+    {
+      "agentId": "ignacio",
+      "action": "error",
+      "reason": "ignacio: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChjFaj46xxXX2Zeq7oDat\"}",
+      "attempts": [],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    }
+  ],
+  "curatorActions": [],
+  "totals": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "estimatedCostUsd": 0
+  },
+  "errors": [
+    "joaquin: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChjFaic4hRmms7YuTbRrm\"}",
+    "amparo: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChjFaioioepms525phHry\"}",
+    "oscar: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChjFaivuf8ZFeevXupcDf\"}",
+    "ignacio: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChjFaj46xxXX2Zeq7oDat\"}"
+  ]
+}
