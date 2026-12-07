@@ -6,7 +6,7 @@
     "infraestructuras",
     "riesgo"
   ],
-  "status": "dormant",
+  "status": "archived",
   "createdAt": "2026-11-22T08:59:51.752Z",
   "lastActivityAt": "2026-11-23T03:21:22.335Z",
   "summary": "Andrés Quiroga sostiene que la capacidad real de un sistema con colas la fija el espacio de espera, no el punto de servicio, y que ese espacio se infradimensiona por coste. Nuria Echevarría distingue buffer que retrasa de buffer que caduca y muestra que con entrada no Poisson el buffer decide por sí solo. Paula Arrieta advierte que el nombre contable («ociosa» frente a «reserva») determina si el…",

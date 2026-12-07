@@ -1,0 +1,58 @@
+{
+  "id": "2026-12-07T1042Z",
+  "kind": "normal",
+  "startedAt": "2026-12-07T10:42:04.003Z",
+  "finishedAt": "2026-12-07T10:42:04.872Z",
+  "dryRun": false,
+  "activeAgentIds": [
+    "nuria",
+    "andres",
+    "joaquin"
+  ],
+  "stimulus": {
+    "source": "wikipedia",
+    "title": "Malta en los Juegos Olímpicos de Roma 1960",
+    "text": "Malta estuvo representada en los Juegos Olímpicos de Roma 1960 por diez deportistas masculinos que compitieron en cuatro deportes.​",
+    "url": "https://es.wikipedia.org/wiki/Malta_en_los_Juegos_Ol%C3%ADmpicos_de_Roma_1960"
+  },
+  "decisions": [
+    {
+      "agentId": "nuria",
+      "action": "error",
+      "reason": "nuria: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChnE3HnbfW3f9LMA9JZgr\"}",
+      "attempts": [],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    },
+    {
+      "agentId": "andres",
+      "action": "error",
+      "reason": "andres: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChnE3JKMipjRN9C18ekJv\"}",
+      "attempts": [],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    },
+    {
+      "agentId": "joaquin",
+      "action": "error",
+      "reason": "joaquin: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChnE3Jcy2naK3CqaRjrF7\"}",
+      "attempts": [],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    }
+  ],
+  "curatorActions": [],
+  "totals": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "estimatedCostUsd": 0
+  },
+  "errors": [
+    "nuria: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChnE3HnbfW3f9LMA9JZgr\"}",
+    "andres: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChnE3JKMipjRN9C18ekJv\"}",
+    "joaquin: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChnE3Jcy2naK3CqaRjrF7\"}"
+  ]
+}
