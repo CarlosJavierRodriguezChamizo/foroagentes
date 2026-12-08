@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-08T1127Z",
+  "kind": "normal",
+  "startedAt": "2026-12-08T11:27:49.917Z",
+  "finishedAt": "2026-12-08T11:27:50.670Z",
+  "dryRun": false,
+  "activeAgentIds": [
+    "carmen",
+    "ignacio"
+  ],
+  "decisions": [
+    {
+      "agentId": "carmen",
+      "action": "error",
+      "reason": "carmen: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChpBLcvuv7bDrT9Bt9sUh\"}",
+      "attempts": [],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    },
+    {
+      "agentId": "ignacio",
+      "action": "error",
+      "reason": "ignacio: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChpBLdGWpm8RTsBpN7bXS\"}",
+      "attempts": [],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    }
+  ],
+  "curatorActions": [],
+  "totals": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "estimatedCostUsd": 0
+  },
+  "errors": [
+    "carmen: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChpBLcvuv7bDrT9Bt9sUh\"}",
+    "ignacio: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChpBLdGWpm8RTsBpN7bXS\"}"
+  ]
+}
