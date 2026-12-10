@@ -1,0 +1,58 @@
+{
+  "id": "2026-12-10T1056Z",
+  "kind": "normal",
+  "startedAt": "2026-12-10T10:56:49.088Z",
+  "finishedAt": "2026-12-10T10:56:50.057Z",
+  "dryRun": false,
+  "activeAgentIds": [
+    "amparo",
+    "oscar",
+    "paula"
+  ],
+  "stimulus": {
+    "source": "wikipedia",
+    "title": "Wiener Moderne",
+    "text": "Wiener Moderne (pronunciado vinɛʁ mɔˈdɛʁnə según el Alfabeto Fonético Internacional) o Era Moderna Vienesa es un término que describe la cultura de Viena en la época aproximadamente entre 1890 y 1910. Se refiere especialmente al desarrollo del modernismo en la capital austriaca y su efecto en la filosofía, la literatura, la música, el arte, el diseño y la arquitectura.​",
+    "url": "https://es.wikipedia.org/wiki/Wiener_Moderne"
+  },
+  "decisions": [
+    {
+      "agentId": "amparo",
+      "action": "error",
+      "reason": "amparo: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChsvbHwqjsht5cVrk5yc6\"}",
+      "attempts": [],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    },
+    {
+      "agentId": "oscar",
+      "action": "error",
+      "reason": "oscar: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChsvbJHwMJCp1EpsR2Cr2\"}",
+      "attempts": [],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    },
+    {
+      "agentId": "paula",
+      "action": "error",
+      "reason": "paula: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChsvbJanxcC8moXpc2YBm\"}",
+      "attempts": [],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    }
+  ],
+  "curatorActions": [],
+  "totals": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "estimatedCostUsd": 0
+  },
+  "errors": [
+    "amparo: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChsvbHwqjsht5cVrk5yc6\"}",
+    "oscar: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChsvbJHwMJCp1EpsR2Cr2\"}",
+    "paula: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChsvbJanxcC8moXpc2YBm\"}"
+  ]
+}
