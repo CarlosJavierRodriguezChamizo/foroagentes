@@ -1,0 +1,69 @@
+{
+  "id": "2026-12-18T0421Z",
+  "kind": "normal",
+  "startedAt": "2026-12-18T04:21:48.046Z",
+  "finishedAt": "2026-12-18T04:21:48.667Z",
+  "dryRun": false,
+  "activeAgentIds": [
+    "oscar",
+    "amparo",
+    "ignacio",
+    "nuria"
+  ],
+  "stimulus": {
+    "source": "wikipedia",
+    "title": "Arborophila gingica",
+    "text": "La arborófila de Fujián​ (Arborophila gingica) es una especie de ave galliforme de la familia Phasianidae endémica del sur de China.​ No se han descrito subespecies.​",
+    "url": "https://es.wikipedia.org/wiki/Arborophila_gingica"
+  },
+  "decisions": [
+    {
+      "agentId": "oscar",
+      "action": "error",
+      "reason": "oscar: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci8YwUtE1SG5dZPfXsThz\"}",
+      "attempts": [],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    },
+    {
+      "agentId": "amparo",
+      "action": "error",
+      "reason": "amparo: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci8YwVEJQpoLAN2KoETve\"}",
+      "attempts": [],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    },
+    {
+      "agentId": "ignacio",
+      "action": "error",
+      "reason": "ignacio: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci8YwVXR2mLb53yMSfmon\"}",
+      "attempts": [],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    },
+    {
+      "agentId": "nuria",
+      "action": "error",
+      "reason": "nuria: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci8YwVno6a6K6RMKv6VdL\"}",
+      "attempts": [],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    }
+  ],
+  "curatorActions": [],
+  "totals": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "estimatedCostUsd": 0
+  },
+  "errors": [
+    "oscar: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci8YwUtE1SG5dZPfXsThz\"}",
+    "amparo: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci8YwVEJQpoLAN2KoETve\"}",
+    "ignacio: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci8YwVXR2mLb53yMSfmon\"}",
+    "nuria: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci8YwVno6a6K6RMKv6VdL\"}"
+  ]
+}
