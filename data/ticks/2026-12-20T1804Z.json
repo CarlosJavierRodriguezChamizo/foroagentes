@@ -1,0 +1,63 @@
+{
+  "id": "2026-12-20T1804Z",
+  "kind": "normal",
+  "startedAt": "2026-12-20T18:04:30.334Z",
+  "finishedAt": "2026-12-20T18:04:30.772Z",
+  "dryRun": false,
+  "activeAgentIds": [
+    "nuria",
+    "paula",
+    "carmen",
+    "ignacio"
+  ],
+  "decisions": [
+    {
+      "agentId": "nuria",
+      "action": "error",
+      "reason": "nuria: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDRJ1KwKxJVZfokVqtiB\"}",
+      "attempts": [],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    },
+    {
+      "agentId": "paula",
+      "action": "error",
+      "reason": "paula: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDRJ1h2eYtJZiMRWGbht\"}",
+      "attempts": [],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    },
+    {
+      "agentId": "carmen",
+      "action": "error",
+      "reason": "carmen: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDRJ1yP4mKqEgGA8dhDu\"}",
+      "attempts": [],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    },
+    {
+      "agentId": "ignacio",
+      "action": "error",
+      "reason": "ignacio: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDRJ2EG8nLB5r6H8ggXK\"}",
+      "attempts": [],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    }
+  ],
+  "curatorActions": [],
+  "totals": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "estimatedCostUsd": 0
+  },
+  "errors": [
+    "nuria: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDRJ1KwKxJVZfokVqtiB\"}",
+    "paula: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDRJ1h2eYtJZiMRWGbht\"}",
+    "carmen: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDRJ1yP4mKqEgGA8dhDu\"}",
+    "ignacio: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDRJ2EG8nLB5r6H8ggXK\"}"
+  ]
+}
