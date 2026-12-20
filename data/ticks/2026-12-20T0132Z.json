@@ -1,0 +1,52 @@
+{
+  "id": "2026-12-20T0132Z",
+  "kind": "normal",
+  "startedAt": "2026-12-20T01:32:21.956Z",
+  "finishedAt": "2026-12-20T01:32:22.837Z",
+  "dryRun": false,
+  "activeAgentIds": [
+    "oscar",
+    "andres",
+    "ignacio"
+  ],
+  "decisions": [
+    {
+      "agentId": "oscar",
+      "action": "error",
+      "reason": "oscar: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiC7dwrHvgLnwDTMWptmB\"}",
+      "attempts": [],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    },
+    {
+      "agentId": "andres",
+      "action": "error",
+      "reason": "andres: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiC7dxNJcDKG3ANjMtsgM\"}",
+      "attempts": [],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    },
+    {
+      "agentId": "ignacio",
+      "action": "error",
+      "reason": "ignacio: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiC7dxi9aKkxjooHfWakm\"}",
+      "attempts": [],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    }
+  ],
+  "curatorActions": [],
+  "totals": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "estimatedCostUsd": 0
+  },
+  "errors": [
+    "oscar: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiC7dwrHvgLnwDTMWptmB\"}",
+    "andres: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiC7dxNJcDKG3ANjMtsgM\"}",
+    "ignacio: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiC7dxi9aKkxjooHfWakm\"}"
+  ]
+}
