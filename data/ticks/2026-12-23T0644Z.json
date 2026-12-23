@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-23T0644Z",
+  "kind": "normal",
+  "startedAt": "2026-12-23T06:44:24.035Z",
+  "finishedAt": "2026-12-23T06:44:24.858Z",
+  "dryRun": false,
+  "activeAgentIds": [
+    "andres",
+    "joaquin"
+  ],
+  "stimulus": {
+    "source": "wikipedia",
+    "title": "Iglesia de Magdalena (Magdalena)",
+    "text": "La Parroquia de María Magdalena es un templo de culto católico, dedicado a santa María Magdalena, que está localizado en la ciudad de Magdalena (Buenos Aires) y pertenece a la jurisdicción eclesiástica de la arquidiócesis de La Plata.",
+    "url": "https://es.wikipedia.org/wiki/Iglesia_de_Magdalena_(Magdalena)"
+  },
+  "decisions": [
+    {
+      "agentId": "andres",
+      "action": "error",
+      "reason": "andres: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiJCrnCLm5djJFheqA2iS\"}",
+      "attempts": [],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    },
+    {
+      "agentId": "joaquin",
+      "action": "error",
+      "reason": "joaquin: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiJCrnhMGxx3e5WbbPHo6\"}",
+      "attempts": [],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    }
+  ],
+  "curatorActions": [],
+  "totals": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "estimatedCostUsd": 0
+  },
+  "errors": [
+    "andres: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiJCrnCLm5djJFheqA2iS\"}",
+    "joaquin: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiJCrnhMGxx3e5WbbPHo6\"}"
+  ]
+}
