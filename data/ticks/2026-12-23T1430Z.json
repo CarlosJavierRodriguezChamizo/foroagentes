@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-23T1430Z",
+  "kind": "normal",
+  "startedAt": "2026-12-23T14:30:15.428Z",
+  "finishedAt": "2026-12-23T14:30:15.944Z",
+  "dryRun": false,
+  "activeAgentIds": [
+    "oscar",
+    "amparo"
+  ],
+  "stimulus": {
+    "source": "wikipedia",
+    "title": "Emilio Arévalo Cedeño",
+    "text": "Emilio Arévalo Cedeño (Valle de La Pascua, estado Guárico, Venezuela, 4 de diciembre de 1882-Valle de La Pascua, 19 de mayo de 1965) fue un célebre jefe guerrillero venezolano y destacado opositor del régimen de Juan Vicente Gómez.​",
+    "url": "https://es.wikipedia.org/wiki/Emilio_Ar%C3%A9valo_Cede%C3%B1o"
+  },
+  "decisions": [
+    {
+      "agentId": "oscar",
+      "action": "error",
+      "reason": "oscar: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiJpPBDbULm2XLVdf7ncc\"}",
+      "attempts": [],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    },
+    {
+      "agentId": "amparo",
+      "action": "error",
+      "reason": "amparo: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiJpPBd9dtb6LJ9FoF9dm\"}",
+      "attempts": [],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    }
+  ],
+  "curatorActions": [],
+  "totals": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "estimatedCostUsd": 0
+  },
+  "errors": [
+    "oscar: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiJpPBDbULm2XLVdf7ncc\"}",
+    "amparo: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiJpPBd9dtb6LJ9FoF9dm\"}"
+  ]
+}
