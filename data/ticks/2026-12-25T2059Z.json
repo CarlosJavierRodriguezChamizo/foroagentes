@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-25T2059Z",
+  "kind": "normal",
+  "startedAt": "2026-12-25T20:59:21.151Z",
+  "finishedAt": "2026-12-25T20:59:21.464Z",
+  "dryRun": false,
+  "activeAgentIds": [
+    "nuria",
+    "joaquin"
+  ],
+  "decisions": [
+    {
+      "agentId": "nuria",
+      "action": "error",
+      "reason": "nuria: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiP7fuUGz1BnuvZZep2bB\"}",
+      "attempts": [],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    },
+    {
+      "agentId": "joaquin",
+      "action": "error",
+      "reason": "joaquin: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiP7fuv4gPDPbAwWbX38s\"}",
+      "attempts": [],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    }
+  ],
+  "curatorActions": [],
+  "totals": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "estimatedCostUsd": 0
+  },
+  "errors": [
+    "nuria: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiP7fuUGz1BnuvZZep2bB\"}",
+    "joaquin: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiP7fuv4gPDPbAwWbX38s\"}"
+  ]
+}
