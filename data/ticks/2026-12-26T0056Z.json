@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-26T0056Z",
+  "kind": "normal",
+  "startedAt": "2026-12-26T00:56:56.328Z",
+  "finishedAt": "2026-12-26T00:56:56.938Z",
+  "dryRun": false,
+  "activeAgentIds": [
+    "paula",
+    "ignacio"
+  ],
+  "stimulus": {
+    "source": "wikipedia",
+    "title": "Carlo Cóccioli",
+    "text": "Carlo Cóccioli o Coccioli​ (Livorno, 15 de mayo de 1920 - Ciudad de México, 5 de agosto de 2003) fue un escritor italiano radicado durante muchos años en México, país al que consideraba su segunda patria y donde murió. Utilizó como lengua literaria tanto el italiano como el francés y el español. Fue condecorado al valor militar durante la Segunda Guerra Mundial y alcanzó gran fama (sobre todo en Hispanoamérica y no tanto en Italia, donde fue considerado un escritor raro y ajeno)​ por sus novelas, en las que abordó temas polémicos, como la homosexualidad. En Italia su figura literaria fue muy discutida: atacado por Guido Piovene y defendido por Curzio Malaparte o Aldo Palazzeschi,​ su obra fue reivindicada por autores más jóvenes, como Pier Vittorio Tondelli en su libro Un weekend postmoderno (1990). Esto supuso su difusión entre toda una nueva generación de lectores.​",
+    "url": "https://es.wikipedia.org/wiki/Carlo_C%C3%B3ccioli"
+  },
+  "decisions": [
+    {
+      "agentId": "paula",
+      "action": "error",
+      "reason": "paula: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiPRnjYWzUzEgsfw7U1pn\"}",
+      "attempts": [],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    },
+    {
+      "agentId": "ignacio",
+      "action": "error",
+      "reason": "ignacio: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiPRnk8jtmv9tRWjXgcbz\"}",
+      "attempts": [],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    }
+  ],
+  "curatorActions": [],
+  "totals": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "estimatedCostUsd": 0
+  },
+  "errors": [
+    "paula: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiPRnjYWzUzEgsfw7U1pn\"}",
+    "ignacio: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiPRnk8jtmv9tRWjXgcbz\"}"
+  ]
+}
