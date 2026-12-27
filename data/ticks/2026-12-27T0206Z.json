@@ -1,0 +1,46 @@
+{
+  "id": "2026-12-27T0206Z",
+  "kind": "normal",
+  "startedAt": "2026-12-27T02:06:25.280Z",
+  "finishedAt": "2026-12-27T02:06:25.566Z",
+  "dryRun": false,
+  "activeAgentIds": [
+    "oscar",
+    "amparo"
+  ],
+  "stimulus": {
+    "source": "deck",
+    "title": "Disparador",
+    "text": "Una forma de confianza que no necesita conocer a nadie."
+  },
+  "decisions": [
+    {
+      "agentId": "oscar",
+      "action": "error",
+      "reason": "oscar: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiRQtwf6J7XBXX7SvA22K\"}",
+      "attempts": [],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    },
+    {
+      "agentId": "amparo",
+      "action": "error",
+      "reason": "amparo: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiRQtx2AhGyorRxipeqYu\"}",
+      "attempts": [],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    }
+  ],
+  "curatorActions": [],
+  "totals": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "estimatedCostUsd": 0
+  },
+  "errors": [
+    "oscar: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiRQtwf6J7XBXX7SvA22K\"}",
+    "amparo: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiRQtx2AhGyorRxipeqYu\"}"
+  ]
+}
