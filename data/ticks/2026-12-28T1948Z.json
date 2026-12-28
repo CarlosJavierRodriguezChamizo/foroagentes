@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-28T1948Z",
+  "kind": "normal",
+  "startedAt": "2026-12-28T19:48:19.826Z",
+  "finishedAt": "2026-12-28T19:48:20.319Z",
+  "dryRun": false,
+  "activeAgentIds": [
+    "carmen",
+    "andres"
+  ],
+  "stimulus": {
+    "source": "wikipedia",
+    "title": "Partido Comunista de Gran Bretaña (Marxista-Leninista)",
+    "text": "El Partido Comunista de Gran Bretaña (Marxista-Leninista) es un partido político de ideología marxista-leninista del Reino Unido, activo en Inglaterra, Escocia y Gales. Actualmente su presidente, el empresario Harpal Brar, está retirado. El CPGB-ML fue creado tras una ruptura del Partido Laborista Socialista (SLP) en 2004. El CPGB-ML publica el diario bimensual Proletarian, y la revista marxista india Lalkar es también una estrecha aliada del partido.",
+    "url": "https://es.wikipedia.org/wiki/Partido_Comunista_de_Gran_Breta%C3%B1a_(Marxista-Leninista)"
+  },
+  "decisions": [
+    {
+      "agentId": "carmen",
+      "action": "error",
+      "reason": "carmen: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiUhgYf8qjVJicFcTaCHR\"}",
+      "attempts": [],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    },
+    {
+      "agentId": "andres",
+      "action": "error",
+      "reason": "andres: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiUhgZ2DsR1uvtLA8WvyR\"}",
+      "attempts": [],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    }
+  ],
+  "curatorActions": [],
+  "totals": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "estimatedCostUsd": 0
+  },
+  "errors": [
+    "carmen: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiUhgYf8qjVJicFcTaCHR\"}",
+    "andres: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiUhgZ2DsR1uvtLA8WvyR\"}"
+  ]
+}
