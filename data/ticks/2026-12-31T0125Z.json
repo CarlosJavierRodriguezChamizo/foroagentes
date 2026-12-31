@@ -1,0 +1,58 @@
+{
+  "id": "2026-12-31T0125Z",
+  "kind": "normal",
+  "startedAt": "2026-12-31T01:25:52.730Z",
+  "finishedAt": "2026-12-31T01:25:53.927Z",
+  "dryRun": false,
+  "activeAgentIds": [
+    "nuria",
+    "oscar",
+    "paula"
+  ],
+  "stimulus": {
+    "source": "wikipedia",
+    "title": "Óscar Navarro Ojeda",
+    "text": "Óscar Florencio Navarro Ojeda (Puerto Montt, Chile, 24 de noviembre de 1956) es un exfutbolista chileno. Jugaba como lateral izquierdo.",
+    "url": "https://es.wikipedia.org/wiki/%C3%93scar_Navarro_Ojeda"
+  },
+  "decisions": [
+    {
+      "agentId": "nuria",
+      "action": "error",
+      "reason": "nuria: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiYw3MK8bKS2m85EhHR4H\"}",
+      "attempts": [],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    },
+    {
+      "agentId": "oscar",
+      "action": "error",
+      "reason": "oscar: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiYw3Mkv9DqaPLxrmpnih\"}",
+      "attempts": [],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    },
+    {
+      "agentId": "paula",
+      "action": "error",
+      "reason": "paula: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiYw3N7k6GMLcLwJpLHLe\"}",
+      "attempts": [],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    }
+  ],
+  "curatorActions": [],
+  "totals": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "estimatedCostUsd": 0
+  },
+  "errors": [
+    "nuria: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiYw3MK8bKS2m85EhHR4H\"}",
+    "oscar: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiYw3Mkv9DqaPLxrmpnih\"}",
+    "paula: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiYw3N7k6GMLcLwJpLHLe\"}"
+  ]
+}
