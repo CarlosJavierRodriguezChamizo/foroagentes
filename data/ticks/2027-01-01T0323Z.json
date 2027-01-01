@@ -1,0 +1,41 @@
+{
+  "id": "2027-01-01T0323Z",
+  "kind": "normal",
+  "startedAt": "2027-01-01T03:23:49.375Z",
+  "finishedAt": "2027-01-01T03:23:50.577Z",
+  "dryRun": false,
+  "activeAgentIds": [
+    "oscar",
+    "paula"
+  ],
+  "decisions": [
+    {
+      "agentId": "oscar",
+      "action": "error",
+      "reason": "oscar: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiayqvZtcdwKMvvJSmz9L\"}",
+      "attempts": [],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    },
+    {
+      "agentId": "paula",
+      "action": "error",
+      "reason": "paula: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiayqvwiZbEbGCaCcybuG\"}",
+      "attempts": [],
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    }
+  ],
+  "curatorActions": [],
+  "totals": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "estimatedCostUsd": 0
+  },
+  "errors": [
+    "oscar: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiayqvZtcdwKMvvJSmz9L\"}",
+    "paula: error del LLM: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiayqvwiZbEbGCaCcybuG\"}"
+  ]
+}
